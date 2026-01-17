@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+
+# Data (Large Files)
+data/orthomosaics/*.tif
+# Excluding all outputs as they are generated
+outputs/
+
+# OS specific
+.DS_Store
+Thumbs.db
